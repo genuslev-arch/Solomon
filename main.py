@@ -1,11 +1,10 @@
 import asyncio
 import os
 import time
-from dotenv import load_dotenv
+
 from telegram import Bot
 
-# Membaca variabel dari file .env jika tersedia
-load_dotenv()
+
 
 TOKEN = os.getenv("BOT_TOKEN")
 CHAT_ID = os.getenv("CHAT_ID")
